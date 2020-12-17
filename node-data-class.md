@@ -24,7 +24,21 @@ This  class allows you to create nodes with unique key and do various actions.
 if we visited on this node or did not visit.
 
 ## In addition:
-There is an equals function that compares nodes by their key and location in space. If the node has the same key and the same location in space then it is equal to this node 
+There is an equals function that compares nodes by their key and location in space. If the node has the same key and the same location in space then it is equal to this node .
+## How It Works:
+We will first create a node:
+node_data n =new NodeData()
+* The contractor gets nothing and is just starting the variables (the key is created automatically from 0 and so on).
+### Use of functions:
+* n.getKey()-return the key number
+* n.getInfo() -return string false or true.
+* n.setInfo(true/false)- get true or false strung and update the info to be true or false.
+* n.getLocation()-
+return object Which holds the location in the space of that node.
+* n.setLocation(geo_location p)- Updates the location in the space of the same node.
+
+
+
 
 
 
