@@ -9,7 +9,7 @@
 ### variable:
 * sizeOfEdge value(int)- count the number of edges on this graph 
 * modeCount value(int)-count the changes in the graph
-### In this project we are used 11 functions: 
+### In this class we are used 11 functions: 
 1) public node_data getNode(int key)- This function returns from the _nodeData container the node with the same key as the key that this function receives,
 If this key does not exist it will return null.
 2) public edge_data getEdge(int src, int dest)- This function returns from the _edgeData container the edge with the same keys(The first key is the key of the source node, the second key is the key of the destination node),If this keys does not exist it will return null.
