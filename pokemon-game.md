@@ -33,7 +33,8 @@ Each Pokemon has a different score, each time the trainer catches a new Pokemon 
 1) Open the cmd and type the following command : java -jar Ex2.jar 
 #### (YOU NEED TO BE ON THE PROJACT FOLDER!!!)
    ![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F13.PNG?raw=20*20)
-    now the display system will work and you can start playing according to the instructions above.
+    
+now the display system will work and you can start playing according to the instructions above.
 
 2) There is another option and that is to run the game directly as follows:
 The command must be registered: java -jar Ex2 311111111 12
