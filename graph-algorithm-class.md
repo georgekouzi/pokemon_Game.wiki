@@ -88,9 +88,38 @@
          to to read a json array file.
 	 read json array file  of edges and nodes.
 	 This class inherits from JsonSerializer which makes it easier for the gson 
-	 to read a json file according to the parent in the function of the internal class serialize.
+	 to read a json file according to the parent in the function of the internal 
+         class serialize.
 
 ## In addition:
+It is recommended to read about the dijkstra and Tarjan algorithms in order to understand how they work:
+https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm.
+https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm.
 
 ## How It Works:
+1) In the first step, a directed weighted graph must be created - For example: 
+        #### directed_weighted_graph g = new DWGraph_DS()
 
+    #### g.addNode(new NodeData())-->key number 0
+
+    #### g.addNode(new NodeData())-->key number 1
+
+	#### g.addNode(new NodeData())-->key number 2
+	
+    #### g.connect(0, 1, 6.11);
+	#### g.connect(1, 0, 6.11);
+	#### g.connect(2, 1, 9.321);
+	#### g.connect(1, 2, 1.321);
+2) At this point we will create the class object : 
+   #### dw_graph_algorithms algo = new DWGraph_AlgoGW().
+
+3)  In this step We bind the graph we created in the first step to the object by using 
+    the init function that makes a shallow copy - For example: 
+    #### algo.init(g)
+4)  You can now use all the functions of the class,  For example: 
+    * #### algo.isConnected() --> return true or false (if the graph is strongly connected)    
+    * #### algo.shortestPathDist(0, 2).
+    * #### algo.shortestPath(0, 2).
+    * #### directed_weighted_graph g1=algo.copy().
+    * #### algo.save("file//testGraph1").
+    * #### algo.load("file//testGraph1").
