@@ -28,7 +28,7 @@ and choose a Scenario that you want to play (there are 24 games from 0-23)
 After that click Login then the game will run.
 3) Now you can see the Pokemon trainers wisely looking after Pokemon on the graph : 
 
-![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F12.PNG?raw=80*20)
+![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F16.PNG?raw20*20)
 In the picture you can see the graph with the Pokemon trainers ,they are in the shape of a Pokedor. And you can also see the various Pokemon on the graph.
 In addition, you can see the time left for the end of the game and the amount of points that the Pokemon trainers have accumulated.
 Each Pokemon has a different score, each time the trainer catches a new Pokemon his score increases according to the value of that Pokemon.
@@ -37,7 +37,7 @@ Each Pokemon has a different score, each time the trainer catches a new Pokemon 
 #### (YOU NEED TO BE ON THE PROJACT FOLDER!!!)
 
    ![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F13.PNG?raw=20*20)
-    
+
 now the display system will work and you can start playing according to the instructions above.
 
 2) There is another option and that is to run the game directly as follows:
