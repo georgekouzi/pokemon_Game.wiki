@@ -48,7 +48,7 @@ When the number 311111111 is your ID card and the number 12 is step number 12 af
 
 ----
 # Results table:
-![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F14.PNG?raw=true)
+![](https://github.com/georgekouzi/pokemon_Game/blob/main/src/images/%E2%80%8F%E2%80%8F100.PNG?raw=true)
 
 ----
 ### The main functions in Pokemon_Game CLASS and explanation about them :
